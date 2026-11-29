@@ -1,6 +1,6 @@
 {
 	"name": "@naivezip/pi-swarm",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Native-style multi-agent swarm orchestration package for Pi",
 	"type": "module",
 	"keywords": [
